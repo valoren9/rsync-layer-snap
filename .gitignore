@@ -1,0 +1,9 @@
+# rsync-layer-snap (valoren9) local ignores
+.DS_Store
+*.local
+.idea/
+*.swo
+coverage/
+*.log
+*.bak
+build/

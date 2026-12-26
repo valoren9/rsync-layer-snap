@@ -1,0 +1,1 @@
+Wraps rsync snapshots for Docker layer paths piped from the clipboard, emitting line-buffered compact JSON status records.

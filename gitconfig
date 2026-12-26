@@ -1,0 +1,6 @@
+[init]
+	defaultBranch = main
+[pull]
+	rebase = true
+
+# BUFFER_LIMIT=53383
